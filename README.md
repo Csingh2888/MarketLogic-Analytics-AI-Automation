@@ -3,26 +3,18 @@
 
 # 🚀 MarketLogic Analytics
 
-### AI-Powered Omnichannel Customer Insight & Competitive Intelligence Platform
+### AI-Powered Business Intelligence & Multi-Agent Workflow Automation
 
-**Transforming Fragmented Data into Actionable Business Intelligence**
+**Transforming Data into Insights | Empowering Smarter Business Decisions**
 
-![n8n](https://img.shields.io/badge/n8n-Workflow_Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![GenAI](https://img.shields.io/badge/Generative_AI-Multi_Agent_System-8B5CF6?style=for-the-badge)
+![n8n](https://img.shields.io/badge/n8n-Workflow%20Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Generative AI](https://img.shields.io/badge/Generative_AI-Multi_Agent-8B5CF6?style=for-the-badge)
 ![Supabase](https://img.shields.io/badge/Supabase-Database-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Lovable](https://img.shields.io/badge/Lovable-Interactive_Dashboard-FF4785?style=for-the-badge)
-![Groq](https://img.shields.io/badge/Groq-LLM_Inference-F55036?style=for-the-badge)
+![Lovable](https://img.shields.io/badge/Lovable-AI_Dashboard-FF4785?style=for-the-badge)
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-Data_Management-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-Data_Processing-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Google Sheets](https://img.shields.io/badge/Google_Sheets-Data_Integration-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
-![Julius AI](https://img.shields.io/badge/Julius_AI-Visual_Analytics-6366F1?style=for-the-badge)
-
-**Business Analysis | Generative AI | Workflow Automation | Business Intelligence**
-
----
-
-| 📊 Data Sources | 🤖 Specialized AI Agents | 🔄 Merge Pipelines | 📈 Executive Report |
-|:---:|:---:|:---:|:---:|
-| 6 | 3 | 3 | 1 Unified Report |
+![Groq](https://img.shields.io/badge/Groq-AI_Inference-F55036?style=for-the-badge)
+![Gmail](https://img.shields.io/badge/Gmail-Automated_Reporting-EA4335?style=for-the-badge&logo=gmail&logoColor=white)
 
 </div>
 
@@ -30,469 +22,521 @@
 
 ## 📌 Project Overview
 
-MarketLogic Analytics is an AI-powered omnichannel business intelligence platform designed to integrate multiple business data sources, automate data processing, generate intelligent insights, and deliver actionable recommendations through interactive executive dashboards.
+**MarketLogic Analytics** is an AI-powered business intelligence and workflow automation project designed to transform fragmented retail, marketing, customer, and inventory data into consolidated, actionable business insights.
 
-The platform combines competitive pricing, customer reviews, website analytics, social media engagement, advertising performance, and inventory data into a unified analytical ecosystem.
+The solution integrates six business data sources, JavaScript-based data processing, specialized AI agents, automated executive reporting, centralized database storage, and an interactive analytics dashboard.
 
-Using n8n workflow automation, specialized AI agents, Supabase database integration, and Lovable dashboards, the solution demonstrates how fragmented business information can be transformed into meaningful business intelligence.
+The project demonstrates how Business Analysis, Data Analytics, Generative AI, and Workflow Automation can work together to support informed business decisions.
 
-**Industry:** Beauty, Cosmetics & E-commerce Retail
-
-**Project Type:** Generative AI & Business Intelligence Automation
-
-**Program:** Technical Business Analyst Upskilling Program
-
-**Developed By:** Team MarketLogic
+| Project Attribute | Details |
+|---|---|
+| Project Name | MarketLogic Analytics |
+| Industry | Beauty, Cosmetics & E-commerce |
+| Business Platforms | Nykaa and Purplle |
+| Project Type | Generative AI & Workflow Automation |
+| Architecture | Multi-Agent AI System |
+| Automation Platform | n8n |
+| Database | Supabase |
+| Dashboard | Lovable |
+| AI Model Integration | Groq |
+| Reporting | Google Sheets & Gmail |
+| Target Users | Business Analysts, Marketing Teams, Inventory Teams and Leadership |
 
 ---
 
 ## 🎯 Business Problem
 
-Businesses collect large volumes of data across multiple platforms, but these datasets often remain disconnected.
+Retail and e-commerce businesses generate large volumes of data across multiple platforms and business functions.
 
-Traditional reporting requires analysts to manually collect, clean, consolidate, and interpret information from different systems.
+However, pricing information, customer reviews, website analytics, social media engagement, advertising performance, and inventory data are often maintained separately.
 
-### Key Business Challenges
+This fragmented approach creates several business challenges:
 
-- Multiple disconnected business data sources.
-- Time-consuming manual data aggregation.
-- Inconsistent data formats and reporting structures.
-- Limited visibility into competitor pricing.
-- Delayed identification of customer concerns.
-- Difficulty measuring marketing effectiveness.
-- Inventory shortages and missed revenue opportunities.
-- Delayed business insights and strategic decisions.
+- Data scattered across multiple sources.
+- Time-consuming manual data consolidation.
+- Limited visibility into overall business performance.
+- Difficulty identifying relationships between business functions.
+- Delayed identification of inventory and marketing risks.
+- Inconsistent reporting across departments.
+- Limited access to consolidated business recommendations.
+- Increased dependency on manual analysis.
 
-These challenges increase operational effort and make it difficult for organizations to respond quickly to changing market conditions.
+### Key Business Question
+
+> How can businesses transform disconnected data into a unified intelligence system that identifies risks, opportunities, and actionable recommendations?
 
 ---
 
-## 💡 Project Objectives
+## 💡 Proposed Solution
 
-- Automate data collection and consolidation.
-- Standardize datasets into a common structure.
-- Analyze competitor pricing and market positioning.
-- Understand customer sentiment and buying behavior.
+MarketLogic Analytics addresses these challenges through an integrated AI-powered workflow that combines:
+
+- Automated data collection and normalization.
+- Multi-source data consolidation.
+- Specialized AI-driven business analysis.
+- Cross-functional evaluation of business insights.
+- Automated executive report generation.
+- Centralized database storage.
+- Interactive business intelligence visualization.
+
+The objective is not simply to automate reporting, but to convert business data into meaningful insights that support decision-making.
+
+---
+
+## 🎯 Project Objectives
+
+- Consolidate six business data sources into one workflow.
+- Reduce dependency on manual data preparation.
+- Analyze pricing and customer feedback.
 - Evaluate website traffic and social media engagement.
-- Identify inventory risks and advertising inefficiencies.
-- Generate AI-powered executive business reports.
-- Centralize business insights using Supabase.
-- Visualize key business metrics through Lovable.
-- Support faster, data-driven decision-making.
+- Monitor inventory availability and advertising performance.
+- Identify business risks and growth opportunities.
+- Generate actionable AI-powered recommendations.
+- Automate executive-level business reporting.
+- Establish centralized storage using Supabase.
+- Provide consolidated business visibility through Lovable.
 
 ---
 
-## 👥 Target Users
+## 📊 Business Data Sources
 
-| Stakeholder | Business Value |
-|---|---|
-| Business Analysts | Automated data processing and business insights |
-| Marketing Teams | Campaign performance and ROAS analysis |
-| Pricing Teams | Competitive pricing and discount opportunities |
-| Inventory Managers | Stock monitoring and replenishment priorities |
-| Product Managers | Customer feedback and product performance |
-| Business Leadership | Executive reporting and strategic recommendations |
+The workflow processes six key business datasets.
 
----
-
-## 📊 Six Business Data Sources
-
-| Data Source | Key Metrics | Business Purpose |
+| Data Source | Business Focus | Analysis Objective |
 |---|---|---|
-| 🛍️ Competitor Pricing – Nykaa & Purplle | MRP, selling price, discounts | Pricing intelligence |
-| ⭐ Customer Reviews | Ratings, reviews, sentiment | Customer satisfaction |
-| 📈 Google Analytics 4 | Sessions, conversions, purchases, revenue | Website performance |
-| 📱 Instagram Reels | Views, likes, comments, shares | Customer engagement |
-| 📢 Meta Ads | Spend, impressions, CTR, ROAS | Advertising effectiveness |
-| 📦 Inventory | Stock levels, availability, reorder status | Inventory optimization |
+| Pricing Data | Product Pricing | Compare pricing across platforms and identify pricing opportunities |
+| Customer Reviews | Customer Experience | Analyze ratings, feedback and customer sentiment |
+| Google Analytics 4 | Website Performance | Evaluate traffic, sessions, engagement and conversions |
+| Instagram Reels | Social Media | Analyze content engagement and audience behavior |
+| Meta Ads | Digital Marketing | Evaluate campaign performance, advertising spend and ROAS |
+| Inventory | Stock Management | Monitor stock availability and inventory-related risks |
 
-The workflow ingests these six datasets through Google Sheets and processes them into a unified analytical structure.
+These datasets provide a cross-functional view of retail and e-commerce performance.
 
 ---
 
-## 🏗️ End-to-End Solution Architecture
+## ⚙️ End-to-End n8n Workflow
+
+The complete workflow integrates data collection, normalization, consolidation, multi-agent AI analysis, executive reporting, and dashboard integration.
+
+![MarketLogic Analytics n8n Workflow](Market_Logic%20N8N%20Workflow.webp)
+
+---
+
+## 🏗️ Solution Architecture
 
 ```mermaid
 flowchart TD
-    T[Workflow Trigger]
 
-    T --> P[Competitor Pricing]
-    T --> R[Customer Reviews]
-    T --> G[Google Analytics 4]
-    T --> I[Instagram Reels]
-    T --> M[Meta Ads]
-    T --> S[Inventory]
+    T["Manual Trigger"]
 
-    P --> N[Data Cleaning and Normalization]
-    R --> N
-    G --> N
-    I --> N
-    M --> N
-    S --> N
+    T --> P["Pricing Data"]
+    T --> R["Customer Reviews"]
+    T --> G["Google Analytics 4"]
+    T --> I["Instagram Reels"]
+    T --> M["Meta Ads"]
+    T --> S["Inventory Data"]
 
-    N --> M1[Merge 1: Pricing and Reviews]
-    N --> M2[Merge 2: GA4 and Reels]
-    N --> M3[Merge 3: Inventory and Ads]
+    P --> N1["Data Normalization"]
+    R --> N1
 
-    M1 --> C[Combined Data]
-    M2 --> C
-    M3 --> C
+    G --> N2["Data Normalization"]
+    I --> N2
 
-    C --> MC[Master AI Coordinator]
+    M --> N3["Data Normalization"]
+    S --> N3
 
-    MC --> A[Agent A: Pricing and Reviews]
-    MC --> B[Agent B: Behavior and Engagement]
-    MC --> D[Agent C: Inventory and Ads]
+    N1 --> A["Pricing and Reviews Merge"]
+    N2 --> B["GA4 and Reels Merge"]
+    N3 --> C["Meta Ads and Inventory Merge"]
 
-    A --> MA[Merge All Agent Outputs]
-    B --> MA
-    D --> MA
+    A --> GS1["Google Sheets"]
+    B --> GS2["Google Sheets"]
+    C --> GS3["Google Sheets"]
 
-    MA --> E[Evaluation AI]
-    E --> F[Structured Executive Report]
+    GS1 --> D["Consolidated Data"]
+    GS2 --> D
+    GS3 --> D
 
-    F --> GS[Google Sheets]
-    F --> GM[Gmail]
-    GS --> HTTP[HTTP Request]
-    HTTP --> SB[Supabase Database]
-    SB --> L[Lovable Dashboard]
+    D --> GS4["Consolidated Google Sheets"]
+    GS4 --> J["JavaScript Processing"]
 
-    classDef source fill:#E8F1FF,stroke:#2563EB,color:#111827
-    classDef agent fill:#EDE9FE,stroke:#7C3AED,color:#111827
-    classDef output fill:#DCFCE7,stroke:#16A34A,color:#111827
+    J --> MA["Master AI Coordinator"]
+    MA --> JS["AI Output Processing"]
 
-    class P,R,G,I,M,S source
-    class MC,A,B,D,E agent
-    class GS,GM,SB,L output
+    JS --> AA["Agent A: Pricing and Reviews"]
+    JS --> AB["Agent B: Behavior and Engagement"]
+    JS --> AC["Agent C: Inventory and Ads"]
+
+    AA --> MERGE["Merge All Agent Outputs"]
+    AB --> MERGE
+    AC --> MERGE
+
+    MERGE --> E["Evaluation AI"]
+    E --> EC["Evaluation Code"]
+
+    EC --> REPORT["Google Sheets Executive Report"]
+    EC --> MAIL["Gmail Automated Report"]
+
+    REPORT --> HTTP["HTTP Request"]
+    HTTP --> DB["Supabase Database"]
+    DB --> L["Lovable Dashboard"]
 ```
 
 ---
 
-## ⚙️ n8n Workflow – Step-by-Step Process
+## 🔄 Workflow Breakdown
 
-### 1️⃣ Data Collection & Workflow Trigger
+### 1️⃣ Data Collection
 
-The workflow collects six business datasets from Google Sheets.
+The workflow begins with a manual trigger that retrieves business data from six Google Sheets sources.
 
-The solution architecture supports manual execution, scheduled automation, and webhook-based triggering, depending on the configured workflow version.
+Each source represents a different business function, enabling cross-functional analysis within a single workflow.
 
-### 2️⃣ Data Cleaning & Normalization
+### 2️⃣ Data Normalization
 
-JavaScript Code nodes process and standardize the extracted datasets.
+JavaScript Code nodes prepare the individual datasets before consolidation.
 
-Key activities include:
+Key processing activities include:
 
-- Converting data into a common structure.
-- Standardizing field names and data formats.
-- Preparing relevant business metrics.
-- Structuring information for AI-based analysis.
-- Improving consistency across multiple datasets.
+- Standardizing data structures.
+- Formatting input values.
+- Organizing relevant business fields.
+- Preparing datasets for merging.
+- Maintaining consistency across data sources.
 
-### 3️⃣ Business-Focused Merge Pipelines
+### 3️⃣ Business Data Consolidation
 
-The normalized datasets are grouped into three logical business categories.
+The six datasets are organized into three business-focused groups.
 
-| Merge Pipeline | Combined Datasets | Analysis Focus |
-|---|---|---|
-| Merge 1 | Pricing + Customer Reviews | Competitive pricing and sentiment |
-| Merge 2 | GA4 + Instagram Reels | Customer behavior and engagement |
-| Merge 3 | Inventory + Meta Ads | Stock availability and advertising |
+| Business Group | Combined Data |
+|---|---|
+| Pricing & Customer Experience | Pricing + Customer Reviews |
+| Customer Behavior & Engagement | GA4 + Instagram Reels |
+| Inventory & Marketing Performance | Meta Ads + Inventory |
 
-The three pipelines are subsequently consolidated before being passed to the Master AI Coordinator.
+The individual groups are subsequently consolidated into a unified business dataset.
+
+### 4️⃣ Intermediate Google Sheets Reporting
+
+Google Sheets nodes store intermediate and consolidated datasets.
+
+This supports:
+
+- Data visibility.
+- Structured reporting.
+- Review of processed information.
+- Traceability across workflow stages.
+
+### 5️⃣ Master AI Coordinator
+
+The Master AI Coordinator processes the consolidated business information and prepares it for specialized AI analysis.
+
+Its role is to provide structured business context to the three AI agents.
+
+### 6️⃣ Specialized AI Agents
+
+Three dedicated AI agents analyze different business functions.
+
+Each agent focuses on a specific business domain, allowing the workflow to generate more targeted insights.
+
+### 7️⃣ Merge All Agent Outputs
+
+The outputs generated by Agent A, Agent B, and Agent C are combined through a Merge node.
+
+The unified output is then passed to Evaluation AI for cross-functional business analysis.
+
+### 8️⃣ Evaluation AI
+
+Evaluation AI synthesizes the merged agent outputs and generates a consolidated executive business report.
+
+It identifies:
+
+- Key business insights.
+- Cross-functional relationships.
+- Potential business risks.
+- Growth opportunities.
+- Actionable recommendations.
+
+### 9️⃣ Evaluation Code
+
+The Evaluation Code node processes and structures the AI-generated report for downstream reporting and database integration.
+
+### 🔟 Automated Reporting and Integration
+
+The final report is directed to:
+
+- Google Sheets for structured reporting.
+- Gmail for automated report delivery.
+- Supabase through an HTTP Request node for centralized storage.
+- Lovable for business intelligence visualization.
 
 ---
 
-## 🧠 Multi-Agent AI Architecture
+## 🤖 Multi-Agent AI Architecture
 
-### 🤖 Master AI Coordinator
+The project uses a specialized multi-agent approach rather than relying on a single AI agent for every business function.
 
-The Master AI Coordinator acts as the central orchestration layer of the platform.
+### 🧠 Master AI Coordinator
 
-It understands the consolidated datasets, identifies the business context, and coordinates analytical tasks across three specialized AI agents.
+**Role:** Business Data Coordinator
 
-**Key Responsibilities:**
-
-- Understand merged business datasets.
-- Identify relevant analytical requirements.
-- Coordinate domain-specific AI agents.
-- Structure information for specialized analysis.
-- Support modular and scalable AI architecture.
+- Processes consolidated business information.
+- Prepares context for specialized analysis.
+- Supports coordination across business functions.
+- Passes structured information to downstream agents.
 
 ---
 
-### 🟢 AI Agent A – Pricing & Customer Reviews Analyst
+### 💰 Agent A — Pricing & Customer Reviews Analyst
 
-**Input:** Competitor Pricing + Customer Reviews
+**Input:** Pricing Data + Customer Reviews
 
-**Key Responsibilities:**
+**Business Responsibilities:**
 
-- Compare product pricing across Nykaa and Purplle.
-- Identify pricing gaps and discount opportunities.
-- Evaluate competitive market positioning.
-- Analyze customer reviews and ratings.
-- Identify positive and negative customer sentiment.
-- Highlight product strengths and recurring complaints.
-- Recommend pricing and positioning strategies.
+- Analyze product pricing across platforms.
+- Evaluate customer ratings and feedback.
+- Identify pricing-related opportunities.
+- Examine relationships between pricing and customer sentiment.
+- Highlight customer experience concerns.
+- Recommend pricing and customer experience improvements.
 
-**Business Outcome:** Competitive pricing intelligence and improved understanding of customer expectations.
+**Expected Business Value:**
+
+Improved pricing visibility, customer understanding, and identification of competitive opportunities.
 
 ---
 
-### 🔵 AI Agent B – Customer Behavior & Engagement Analyst
+### 📱 Agent B — Customer Behavior & Engagement Analyst
 
 **Input:** Google Analytics 4 + Instagram Reels
 
-**Key Responsibilities:**
+**Business Responsibilities:**
 
 - Analyze website traffic and user behavior.
-- Evaluate sessions, purchases, and conversions.
-- Monitor Instagram Reels engagement.
-- Identify content performance trends.
-- Analyze customer journey and drop-off points.
-- Identify opportunities to improve conversion rates.
-- Recommend customer engagement and content strategies.
+- Evaluate sessions and engagement metrics.
+- Identify conversion-related opportunities.
+- Assess Instagram Reels performance.
+- Examine relationships between social engagement and website activity.
+- Recommend customer engagement improvements.
 
-**Business Outcome:** Better customer engagement and identification of conversion opportunities.
+**Expected Business Value:**
+
+Better understanding of customer behavior, digital engagement, and potential conversion opportunities.
 
 ---
 
-### 🟣 AI Agent C – Inventory & Advertising Analyst
+### 📦 Agent C — Inventory & Advertising Analyst
 
-**Input:** Inventory + Meta Ads
+**Input:** Inventory Data + Meta Ads
 
-**Key Responsibilities:**
+**Business Responsibilities:**
 
-- Evaluate stock levels and product availability.
+- Evaluate inventory levels and stock availability.
 - Identify low-stock and out-of-stock risks.
-- Analyze Meta Ads campaign performance.
+- Analyze advertising campaign performance.
 - Evaluate advertising spend and ROAS.
-- Identify inventory constraints affecting campaigns.
-- Recommend replenishment priorities.
-- Identify advertising budget optimization opportunities.
+- Identify inventory constraints affecting marketing performance.
+- Recommend inventory planning and advertising optimization actions.
 
-**Business Outcome:** Improved inventory planning and marketing spend effectiveness.
+**Expected Business Value:**
+
+Better alignment between inventory availability, advertising investment, and business demand.
 
 ---
 
-## 🔍 Evaluation AI – Executive Intelligence Layer
+### 🔍 Evaluation AI — Executive Report Generator
 
-After the three specialized AI agents complete their analysis, their outputs are consolidated using a Merge node.
+**Input:** Combined Outputs of Agent A, Agent B and Agent C
 
-The merged output is passed to Evaluation AI, which synthesizes the findings into a unified executive business report.
+Evaluation AI acts as the final business intelligence layer.
 
-### Key Responsibilities
+Its responsibilities include:
 
-- Consolidate insights from Agents A, B, and C.
-- Identify key business trends.
-- Highlight critical business risks.
-- Identify revenue and growth opportunities.
-- Generate actionable recommendations.
-- Prepare a clear executive business summary.
-- Support strategic business decision-making.
+- Combining insights from all three AI agents.
+- Identifying relationships across business functions.
+- Consolidating important business findings.
+- Highlighting potential risks and opportunities.
+- Generating actionable recommendations.
+- Creating a unified executive business report.
 
-An Evaluation Code node then structures the AI-generated report for downstream reporting and database integration.
-
-### Executive Report Components
-
-| Component | Description |
+| Executive Report Component | Purpose |
 |---|---|
-| Executive Summary | Overall business performance |
-| Key Insights | Important findings across business functions |
-| Business Risks | Pricing, inventory, marketing and customer risks |
-| Opportunities | Potential business improvement areas |
-| Recommendations | AI-generated suggested business actions |
+| Executive Summary | Consolidated business performance overview |
+| Top Insights | Important findings from specialized agents |
+| Recommendations | Suggested business improvement actions |
+| Risks | Potential operational and business concerns |
+| Opportunities | Potential areas for growth and optimization |
+
+AI-generated findings require business validation before implementation.
 
 ---
 
-## 📤 Automated Report Delivery
+## 📧 Automated Business Reporting
 
-The final executive report is distributed through multiple channels.
+The workflow uses Google Sheets and Gmail to distribute structured business information.
 
-| Output Channel | Purpose |
-|---|---|
-| Google Sheets | Structured report storage and reference |
-| Gmail | Automated executive report delivery |
-| Supabase | Centralized database for processed insights |
-| Lovable | Interactive business intelligence dashboard |
+### Google Sheets
 
-This approach enables stakeholders to access business insights through spreadsheets, email, and a centralized dashboard.
+- Stores intermediate business datasets.
+- Maintains consolidated information.
+- Records final executive reports.
+- Supports review and historical analysis.
+
+### Gmail
+
+- Delivers executive business reports.
+- Shares key findings and recommendations.
+- Supports timely stakeholder communication.
+- Reduces manual report distribution effort.
 
 ---
 
-## 🗄️ Supabase – Centralized Database Integration
+## 🗄️ Supabase — Centralized Database
 
-Supabase serves as the centralized database layer of the MarketLogic Analytics platform.
+Supabase serves as the centralized database layer in the proposed end-to-end architecture.
 
-After Evaluation AI generates the unified business report, the processed output is structured and transferred to Supabase using an HTTP Request node in n8n.
+The HTTP Request node transfers the processed executive report from n8n to Supabase using its REST API.
 
-### Key Features
+### Database Structure
 
-- Centralized storage of processed business insights.
-- Structured data management using PostgreSQL.
+**Table Name:** `marketlogic_dashboard`
+
+| Column Name | Data Type | Purpose |
+|---|---|---|
+| id | int8 | Unique record identifier |
+| created_at | timestamptz | Record creation timestamp |
+| Workflow_name | text | Workflow identification |
+| report_type | text | Report classification |
+| ai_summary | text | AI-generated executive summary |
+| full_report | jsonb | Complete structured report |
+
+The JSONB data type provides flexibility to store structured report information without creating separate database columns for every new AI-generated field.
+
+### Role of Supabase
+
+- Centralized business report storage.
+- Structured and flexible data management.
 - API-based integration with n8n.
-- Data accessibility for downstream applications.
-- Database integration with Lovable.
-- Support for historical reporting and future expansion.
+- Historical report availability.
+- Backend data source for the Lovable dashboard.
+- Foundation for future analytics expansion.
 
-### Why Supabase?
-
-Supabase bridges the gap between workflow automation and business visualization.
-
-Instead of relying only on static spreadsheets or email reports, processed business information can be stored in a centralized database and retrieved by the dashboard.
-
-```mermaid
-flowchart LR
-    A[Evaluation AI] --> B[Evaluation Code]
-    B --> C[Google Sheets]
-    B --> D[Gmail]
-    C --> E[HTTP Request]
-    E --> F[Supabase]
-    F --> G[Lovable Dashboard]
-```
-
-This architecture separates data processing, storage, and visualization into distinct layers.
+Production implementation requires appropriate authentication, Row Level Security policies, and database access controls.
 
 ---
 
-## 📈 Lovable Dashboard – Business Command Center
+## 📈 Lovable — Business Intelligence Dashboard
 
-Lovable serves as the interactive business interface of the platform.
+Lovable serves as the business-facing visualization layer of MarketLogic Analytics.
 
-The dashboard retrieves processed data from Supabase and presents business KPIs, executive summaries, pricing comparisons, inventory risks, marketing performance, customer sentiment, and AI-generated recommendations in one centralized interface.
+The dashboard is designed to convert stored business information into an interactive and user-friendly interface for decision-makers.
 
-### Dashboard Modules
+### Dashboard Capabilities
 
-| Dashboard Module | Key Functionality |
+| Dashboard Module | Business Purpose |
 |---|---|
-| Executive Summary | Consolidated business performance |
-| Overview | Key business metrics and trends |
-| Pricing & Revenue | Competitor and platform comparisons |
-| Inventory | Stock availability and replenishment risks |
-| Marketing Performance | Campaign spend, CTR and ROAS |
-| Customer Insights | Customer behavior and sentiment |
-| Business Alerts | Identification of business risks |
-| AI Recommendations | Suggested strategic business actions |
-| Workflow Health | Workflow and system monitoring |
-| Reports | Access to generated business reports |
+| Executive Overview | Consolidated business performance |
+| Business KPIs | Monitor key performance indicators |
+| Pricing Intelligence | Compare pricing across retail platforms |
+| Customer Reviews | Analyze customer ratings and sentiment |
+| Google Analytics | Monitor website traffic and engagement |
+| Instagram Reels | Evaluate social media performance |
+| Meta Ads | Analyze campaign performance and ROAS |
+| Inventory | Monitor stock availability and inventory risks |
+| Workflow Monitor | Provide visibility into workflow status |
+| AI Insights | Display executive insights and recommendations |
 
 ### Key Performance Indicators
 
+The dashboard design includes metrics such as:
+
 - Total Revenue
 - Total Orders
+- Total Products
+- Average Order Value
 - Conversion Rate
-- Average Order Value (AOV)
-- Return on Ad Spend (ROAS)
-- Customer Sentiment Distribution
-- Product Performance
-- Inventory Health
-- Platform-wise Revenue
-- Campaign Performance
+- Website Sessions
+- Total Inventory
+- Average ROAS
+- Customer Satisfaction
+- Customer Sentiment
+- Social Media Engagement
 
-### Business Value
+### Business Command Center
 
-The Lovable dashboard transforms complex AI-generated reports into accessible visual insights, helping decision-makers understand business performance and prioritize actions.
+The dashboard is intended to provide leadership with a consolidated view of:
 
-Dashboard freshness depends on successful workflow execution and database updates.
+- Business performance.
+- Pricing opportunities.
+- Marketing effectiveness.
+- Customer experience.
+- Inventory risks.
+- AI-generated recommendations.
+
+Live KPI visualization depends on successful database connectivity, structured metric availability, and dashboard data mapping.
 
 ---
 
-## 📉 Julius AI – Visual Analytics & Executive Reporting
+## 🔗 System Integration
 
-Julius AI complements the automated workflow by transforming processed business datasets into meaningful visual analytics.
+The project combines automation, AI analysis, reporting, database management, and visualization within one architecture.
 
-### Analytical Capabilities
-
-- Interactive charts and visual reports.
-- Product-level purchase analysis.
-- Competitor pricing comparisons.
-- Discount and rating impact analysis.
-- Campaign performance and ROAS comparisons.
-- Inventory and advertising relationship analysis.
-- Website traffic and conversion analysis.
-- Executive summaries and recommendations.
-
-### Project Demonstration Findings
-
-| Metric | Demonstration Result |
+| Technology | Integration Role |
 |---|---|
-| Total GA4 Purchases | 3,264 |
-| Best-Performing Product | Hydro Boost Gel |
-| Highest Product Purchases | 184 |
-| Lowest-Performing Product | Salicylic Cleanser |
-| Lowest Product Purchases | 24 |
-| Leading Platform by Purchases | Nykaa |
-| Nykaa Purchases | 1,718 |
-| Best-Performing Campaign | Beauty Boost |
-| Beauty Boost Average ROAS | 3.45x |
-
-These figures are taken from the project's Julius AI demonstration report and are not independently verified commercial results.
-
----
-
-## 💼 Key Business Insights
-
-### 💰 Pricing Intelligence
-
-- Identify products priced above competitors.
-- Evaluate discount effectiveness.
-- Identify product repositioning opportunities.
-- Recommend targeted pricing strategies.
-
-### ❤️ Customer Sentiment
-
-- Identify low-rated products.
-- Highlight recurring customer complaints.
-- Understand product strengths and weaknesses.
-- Identify customer experience improvement opportunities.
-
-### 📢 Marketing Performance
-
-- Identify high-performing advertising campaigns.
-- Highlight underperforming marketing channels.
-- Evaluate advertising spend effectiveness.
-- Identify conversion optimization opportunities.
-
-### 📦 Inventory & Revenue Optimization
-
-- Identify stock shortage risks.
-- Prioritize replenishment for high-demand products.
-- Align inventory availability with marketing campaigns.
-- Identify potential revenue leakage.
-
----
-
-## 📋 Example Business Recommendations
-
-| Business Observation | Recommended Action |
-|---|---|
-| High-performing advertising campaigns | Evaluate reallocating incremental budget toward high-ROAS campaigns |
-| High traffic but low conversions | Improve landing pages and product information |
-| Low stock with strong demand | Prioritize inventory replenishment |
-| High ratings but low purchases | Review pricing, positioning and conversion barriers |
-| High Instagram engagement | Introduce product-specific calls to action |
-| Weak campaign performance | Review targeting, creative content and advertising spend |
-
-AI-generated recommendations are intended to support human decision-making rather than replace business judgment.
-
----
-
-## 🛠️ Technology Stack
-
-| Technology | Purpose |
-|---|---|
-| n8n | Workflow automation and AI orchestration |
-| Groq | LLM inference for AI agents |
-| JavaScript | Data transformation and normalization |
-| Google Sheets | Data ingestion and report storage |
-| Gmail | Automated report delivery |
-| Supabase | PostgreSQL database and API integration |
+| Google Sheets | Business data input and report storage |
+| n8n | End-to-end workflow orchestration |
+| JavaScript | Data normalization and output processing |
+| Groq | AI model inference |
+| AI Agents | Specialized business analysis |
+| Merge Nodes | Data and AI output consolidation |
+| HTTP Request | REST API-based data transfer |
+| Supabase | Centralized database |
 | Lovable | Interactive business dashboard |
-| Julius AI | Visual analytics and executive reporting |
-| ChatGPT | AI-assisted analysis and insight development |
-| Claude | AI-assisted reasoning and recommendations |
-| Gemini | AI-assisted data understanding |
-| HTTP Request | Communication between integrated services |
-| Webhook | Event-driven workflow triggering |
+| Gmail | Automated report delivery |
+
+### End-to-End Data Journey
+
+**Data Collection → Data Normalization → Data Consolidation → Master AI Coordinator → Specialized AI Agents → Evaluation AI → Executive Reporting → Supabase → Lovable Dashboard**
+
+---
+
+## 📋 Business Analysis Framework — 5P
+
+### 1. Problem
+
+Business data is distributed across multiple platforms and departments, making consolidated analysis difficult.
+
+### 2. Pain
+
+Manual consolidation, fragmented reporting, delayed insights, and limited cross-functional visibility affect decision-making.
+
+### 3. Priorities
+
+- Data consistency.
+- Automated reporting.
+- Cross-functional analysis.
+- Business risk identification.
+- Actionable recommendations.
+- Centralized business visibility.
+
+### 4. Proposal
+
+Develop an AI-powered multi-agent workflow that consolidates business data, generates executive insights, automates reporting, and supports dashboard visualization.
+
+### 5. Proof
+
+The project demonstrates:
+
+- Six-source data integration architecture.
+- JavaScript-based data processing.
+- Three specialized AI agents.
+- Consolidated Evaluation AI reporting.
+- Google Sheets and Gmail reporting workflows.
+- Supabase database structure.
+- Lovable dashboard design.
+
+Quantitative business benefits and production-level performance require further testing and validation.
 
 ---
 
@@ -500,232 +544,222 @@ AI-generated recommendations are intended to support human decision-making rathe
 
 | Business Area | Expected Benefit |
 |---|---|
-| Operational Efficiency | Reduced repetitive manual reporting |
-| Decision-Making | Faster access to consolidated insights |
-| Pricing Strategy | Improved competitive visibility |
-| Marketing Optimization | Better understanding of advertising effectiveness |
-| Inventory Management | Earlier identification of stock risks |
-| Customer Experience | Improved visibility into customer feedback |
-| Executive Reporting | Consistent and structured business summaries |
-| Scalability | Modular architecture for additional data sources |
+| Operational Efficiency | Reduced manual data consolidation and reporting effort |
+| Business Intelligence | Consolidated visibility across business functions |
+| Pricing Strategy | Identification of pricing improvement opportunities |
+| Customer Experience | Better understanding of customer feedback |
+| Marketing Performance | Improved visibility into advertising effectiveness |
+| Inventory Management | Earlier identification of potential stock risks |
+| Stakeholder Reporting | More consistent executive communication |
+| Decision-Making | Actionable, cross-functional business recommendations |
+| Scalability | Foundation for integrating additional data sources |
 
-The project demonstrates potential business benefits. Actual time savings, revenue improvements, and ROI would require measurement in a production environment.
-
----
-
-## 👩‍💻 My Individual Contribution – Chetana Singh
-
-My contribution focused on the executive reporting, database integration, and business visualization components of the MarketLogic Analytics project.
-
-### Key Contribution Areas
-
-- Understanding the consolidated output from Evaluation AI.
-- Working on executive report delivery and integration.
-- Exploring Supabase as a centralized database solution.
-- Working on HTTP Request-based data integration.
-- Connecting processed business insights with Lovable.
-- Developing the interactive business dashboard.
-- Presenting business KPIs and AI-generated recommendations.
-- Contributing to project documentation and presentation.
-- Collaborating with team members on end-to-end integration.
-
-### Business Analysis Perspective
-
-My focus was on transforming AI-generated outputs into meaningful, accessible business intelligence that supports stakeholder understanding and strategic decision-making.
+The project demonstrates potential business value rather than claiming measured production savings or revenue improvements.
 
 ---
 
-## 🧩 Key Challenges Addressed
+## 👥 Target Users
 
-- Managing multiple disconnected datasets.
-- Standardizing inconsistent data structures.
-- Designing business-focused merge pipelines.
-- Coordinating multiple specialized AI agents.
-- Structuring AI-generated executive reports.
-- Integrating n8n with external applications.
-- Configuring database and dashboard connectivity.
-- Maintaining consistency across reporting outputs.
-- Translating technical outputs into business insights.
-
----
-
-## 📂 Suggested Repository Structure
-
-```text
-MarketLogic-Analytics-AI-Automation/
-│
-├── README.md
-│
-├── workflows/
-│   └── MarketLogic-n8n-Workflow.json
-│
-├── datasets/
-│   ├── Pricing.csv
-│   ├── Reviews.csv
-│   ├── GA4.csv
-│   ├── Instagram-Reels.csv
-│   ├── Meta-Ads.csv
-│   └── Inventory.csv
-│
-├── screenshots/
-│   ├── Project-Banner.png
-│   ├── n8n-Workflow.png
-│   ├── Solution-Architecture.png
-│   ├── Lovable-Dashboard.png
-│   ├── Supabase-Database.png
-│   └── Julius-AI-Report.png
-│
-├── reports/
-│   └── Executive-Business-Report.pdf
-│
-└── presentation/
-    └── MarketLogic-Final-Presentation.pptx
-```
+| User Group | Business Value |
+|---|---|
+| Business Analysts | Consolidated data and cross-functional insights |
+| Data Analysts | Structured datasets and performance analysis |
+| Marketing Teams | Campaign and engagement visibility |
+| Inventory Teams | Stock monitoring and risk identification |
+| E-commerce Managers | Pricing and platform performance insights |
+| Business Leadership | Executive reporting and strategic recommendations |
 
 ---
 
-## 🖼️ Project Screenshots
+## 👩‍💻 My Individual Contribution
 
-<!-- Upload the images before enabling these sections.
+As part of the MarketLogic Analytics collaborative project, my contribution focused on business intelligence, workflow integration, database management, and dashboard development.
 
-### End-to-End n8n Workflow
-![n8n Workflow](screenshots/n8n-Workflow.png)
+Key contribution areas included:
 
-### Solution Architecture
-![Architecture](screenshots/Solution-Architecture.png)
+- Understanding business reporting requirements.
+- Supporting cross-functional business analysis.
+- Working with the consolidated executive report.
+- Configuring HTTP Request-based integration in n8n.
+- Creating the Supabase database table structure.
+- Working on API connectivity between n8n and Supabase.
+- Developing the Lovable dashboard interface.
+- Defining business KPIs and dashboard requirements.
+- Supporting the visualization of AI-generated business insights.
+- Troubleshooting database and workflow integration issues.
+- Presenting the business value of Supabase and Lovable integration.
 
-### Lovable Executive Dashboard
-![Lovable Dashboard](screenshots/Lovable-Dashboard.png)
-
-### Supabase Database Integration
-![Supabase Database](screenshots/Supabase-Database.png)
-
-### Julius AI Visual Analytics
-![Julius AI Report](screenshots/Julius-AI-Report.png)
-
--->
-
----
-
-## 🚀 How to Run the Project
-
-### Prerequisites
-
-- n8n account or self-hosted instance.
-- Google Sheets and Gmail credentials.
-- Groq API credentials.
-- Supabase project and database configuration.
-- Lovable project connected to Supabase.
-- Relevant business datasets.
-
-### Setup Instructions
-
-1. Clone or download the repository.
-2. Import the n8n workflow JSON into n8n.
-3. Configure Google Sheets and Gmail credentials.
-4. Configure the Groq Chat Model credentials.
-5. Update the Google Sheets dataset references.
-6. Configure Supabase database tables and API access.
-7. Update the HTTP Request node configuration.
-8. Connect the Lovable dashboard to Supabase.
-9. Execute the workflow and validate all outputs.
-10. Configure scheduled or webhook execution if required.
-
-Never upload API keys, passwords, access tokens, or private customer information to a public repository.
+This project provided practical experience in combining business analysis with Generative AI, workflow automation, database integration, and business intelligence.
 
 ---
 
-## ⚠️ Current Limitations
+## 🛠️ Tools & Technologies
 
-- Data quality depends on the accuracy of source datasets.
-- AI-generated insights require business validation.
-- API usage may be subject to rate limits and subscription restrictions.
-- Dashboard updates depend on successful data synchronization.
-- Production-level security and scalability require additional validation.
-- Actual business ROI has not been independently measured.
+<div align="center">
 
----
+| Technology | Application |
+|---|---|
+| **n8n** | Workflow Automation |
+| **Generative AI** | Business Intelligence |
+| **Groq** | AI Model Integration |
+| **JavaScript** | Data Transformation |
+| **Google Sheets** | Data Management |
+| **Supabase** | PostgreSQL Database |
+| **REST API** | System Integration |
+| **JSON / JSONB** | Structured Data Storage |
+| **Lovable** | Dashboard Development |
+| **Gmail** | Automated Reporting |
+| **GitHub** | Project Documentation |
 
-## 🔮 Future Roadmap
-
-- [ ] Expand e-commerce integrations to Amazon and Flipkart.
-- [ ] Introduce predictive demand forecasting.
-- [ ] Develop Power BI executive dashboards.
-- [ ] Enable real-time streaming data ingestion.
-- [ ] Build a conversational AI business assistant.
-- [ ] Integrate Slack and CRM-based business alerts.
-- [ ] Develop personalized product recommendations.
-- [ ] Introduce machine learning for advanced pattern detection.
-- [ ] Enhance automated data quality validation.
+</div>
 
 ---
 
 ## 🎓 Skills Demonstrated
 
-![Business Analysis](https://img.shields.io/badge/Business_Analysis-2563EB?style=flat-square)
-![Generative AI](https://img.shields.io/badge/Generative_AI-7C3AED?style=flat-square)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-9333EA?style=flat-square)
-![Data Analytics](https://img.shields.io/badge/Data_Analytics-0891B2?style=flat-square)
-![Workflow Automation](https://img.shields.io/badge/Workflow_Automation-EA4B71?style=flat-square)
-![API Integration](https://img.shields.io/badge/API_Integration-059669?style=flat-square)
-![Business Intelligence](https://img.shields.io/badge/Business_Intelligence-D97706?style=flat-square)
-![Data Storytelling](https://img.shields.io/badge/Data_Storytelling-DB2777?style=flat-square)
+### Business Analysis
 
-- Business problem identification and solution design.
-- Multi-agent AI orchestration.
-- Data integration and transformation.
-- Prompt engineering.
-- API and database integration.
-- Executive dashboard development.
-- Business intelligence and data storytelling.
-- Cross-functional team collaboration.
+- Business Problem Identification
+- Requirement Analysis
+- Business Process Understanding
+- KPI Identification
+- Cross-functional Business Analysis
+- Executive Reporting
+- Business Recommendation Development
+
+### Data Analytics
+
+- Data Consolidation
+- Data Normalization
+- Data Transformation
+- Customer Sentiment Analysis
+- Pricing Analysis
+- Marketing Performance Analysis
+- Inventory Analysis
+- Dashboard Design
+
+### Generative AI
+
+- Multi-Agent AI Architecture
+- AI Agent Configuration
+- Prompt Engineering
+- AI Output Evaluation
+- Structured Report Generation
+- AI-powered Business Insights
+
+### Workflow Automation & Integration
+
+- n8n Workflow Development
+- JavaScript Code Nodes
+- Merge Nodes
+- HTTP Request Nodes
+- REST API Integration
+- Supabase Database Management
+- JSON and JSONB Data Handling
+- Automated Email Reporting
+- Dashboard Integration
 
 ---
 
-## 👥 Meet Team MarketLogic
+## 🚧 Challenges & Limitations
 
-| Team Member | Role |
-|---|---|
-| Sohinee Sinha | Team Lead |
-| Anny J | Team Member |
-| Chetana Singh | Team Member |
-| Sristika B | Team Member |
-| Dharani | Team Member |
-| Rashmi Ram | Team Member |
+The project highlights several practical challenges associated with AI-powered business automation.
 
-This project was developed collaboratively as part of the Technical Business Analyst Upskilling Program.
+- Maintaining consistency across multiple data sources.
+- Handling different data structures and formats.
+- Managing AI-generated output quality.
+- Resolving API authentication and schema-related issues.
+- Mapping database fields to dashboard components.
+- Managing platform usage and AI credit limitations.
+- Ensuring business recommendations are supported by source data.
+- Implementing appropriate database security and access controls.
 
----
+The dashboard's complete live integration and production readiness require further validation.
 
-## 📢 Project Disclaimer
-
-MarketLogic Analytics is a collaborative learning and portfolio project demonstrating the application of Generative AI, business analysis, workflow automation, and business intelligence.
-
-The project is intended for educational and demonstration purposes. The displayed analytical results should not be interpreted as independently verified business performance of Nykaa, Purplle, or any other organization.
+AI-generated recommendations should support human decision-making rather than replace business judgment.
 
 ---
 
-## 🤝 Connect With Me
+## 🔮 Future Enhancements
 
-**Chetana Singh**
+- Integrate direct business platform APIs.
+- Implement scheduled workflow execution.
+- Introduce webhook-based event triggering.
+- Enhance automated data validation.
+- Add structured KPI storage for dashboard calculations.
+- Implement historical performance tracking.
+- Introduce automated business risk alerts.
+- Improve AI output validation.
+- Enable role-based dashboard access.
+- Implement database security policies.
+- Enhance real-time dashboard synchronization.
+- Introduce predictive business analytics.
+- Add human approval for critical business recommendations.
 
-Business Analyst | Data Analytics | Generative AI | Workflow Automation
+---
 
-![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github)
+## 📂 Repository Structure
+
+```text
+MarketLogic-Analytics-AI-Automation/
+│
+├── README.md
+└── Market_Logic N8N Workflow.webp
+```
+
+---
+
+## 📌 Project Documentation Note
+
+This repository showcases the MarketLogic Analytics project through its business problem, solution architecture, n8n workflow visualization, multi-agent AI design, reporting approach, database integration, and dashboard concept.
+
+The executable n8n workflow JSON, original datasets, API credentials, and additional supporting files are not currently included.
+
+This repository is intended for portfolio, learning, and project demonstration purposes.
+
+---
+
+## 🔐 Data Privacy & Security
+
+- API credentials are not included in this repository.
+- Confidential business information should not be publicly shared.
+- AI-generated insights require appropriate validation.
+- Production deployment requires secure authentication and database access controls.
+
+---
+
+## 🌟 Key Learnings
+
+This project strengthened my understanding of how Business Analysis, Data Analytics, Generative AI, and Workflow Automation can be combined to solve cross-functional business problems.
+
+The most important learning was that successful AI solutions begin with understanding the business problem, not simply selecting the technology.
+
+Technology enables automation, but business context, data quality, and human judgment determine the effectiveness of the solution.
+
+---
+
+## 🤝 Collaboration
+
+MarketLogic Analytics is a collaborative Generative AI project combining business analysis, data processing, AI-driven insights, workflow automation, and dashboard development.
+
+The project reflects the importance of teamwork, knowledge sharing, and cross-functional collaboration in building integrated business solutions.
 
 ---
 
 <div align="center">
 
-### ⭐ From Fragmented Data to Actionable Insights
+## 👩‍💻 Chetana Singh
 
-**Collect → Transform → Analyze → Evaluate → Visualize → Decide**
+**Business Analyst | Data Analytics | Generative AI | Workflow Automation**
 
-**AI-Powered | Automated | Intelligent | Business-Focused**
+[![GitHub](https://img.shields.io/badge/GitHub-Csingh2888-181717?style=for-the-badge&logo=github)](https://github.com/Csingh2888)
 
-If you find this project interesting, consider giving the repository a ⭐.
+---
 
-**Developed with collaboration, curiosity and continuous learning by Team MarketLogic.**
+### 💡 From Fragmented Data to Unified Business Intelligence
+
+**Business Understanding + Data Analytics + Generative AI + Automation**
+
+⭐ If you find this project interesting, consider starring this repository.
 
 </div>
-
